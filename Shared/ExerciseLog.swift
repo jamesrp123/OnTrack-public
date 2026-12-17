@@ -11,10 +11,21 @@ enum Owner: RawRepresentable, Codable, CaseIterable, Hashable {
         else { return nil }
     }
 
-    var rawValue: String { self == .james ? "James" : PersonalConfig.partnerName }
+    // A switch, not `self == .james`: for RawRepresentable, == compares rawValue and would recurse.
+    var rawValue: String {
+        switch self {
+        case .james: return "James"
+        case .partner: return PersonalConfig.partnerName
+        }
+    }
 
     /// Role name used in bundled data (podcast-feeds.json "owners"), independent of the configured name.
-    var role: String { self == .james ? "James" : "Partner" }
+    var role: String {
+        switch self {
+        case .james: return "James"
+        case .partner: return "Partner"
+        }
+    }
 
     init(from decoder: Decoder) throws {
         let value = try decoder.singleValueContainer().decode(String.self)

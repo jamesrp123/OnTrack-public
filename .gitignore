@@ -1,4 +1,5 @@
 build/
+build-mac/
 build-email-mac/
 __pycache__/
 *.pyc
