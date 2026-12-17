@@ -1,0 +1,110 @@
+{
+  "2026 Fifth Universal Definition of Myocardial Infarction": {
+    "visuals": {
+      "Figure 1/p6": {
+        "id": "Figure 1/p6",
+        "label": "Figure 1",
+        "title": "Three clinical settings of MI",
+        "location": {
+          "page": 6,
+          "heading": [
+            0.077047,
+            0.597452,
+            0.249305,
+            0.611059
+          ],
+          "startTop": 0.086935
+        }
+      },
+      "Table 1/p7": {
+        "id": "Table 1/p7",
+        "label": "Table 1",
+        "title": "Fourth and Fifth UDMI comparison",
+        "location": {
+          "page": 7,
+          "heading": [
+            0.081524,
+            0.073237,
+            0.135784,
+            0.086844
+          ]
+        }
+      },
+      "Table 2/p8": {
+        "id": "Table 2/p8",
+        "label": "Table 2",
+        "title": "Mechanisms of acute myocardial injury",
+        "location": {
+          "page": 8,
+          "heading": [
+            0.520476,
+            0.073237,
+            0.574737,
+            0.086844
+          ]
+        }
+      },
+      "Figure 2/p11": {
+        "id": "Figure 2/p11",
+        "label": "Figure 2",
+        "title": "Diagnostic pathway for possible primary MI",
+        "location": {
+          "page": 11,
+          "heading": [
+            0.086571,
+            0.828594,
+            0.215297,
+            0.842201
+          ],
+          "startTop": 0.088194
+        }
+      },
+      "Figure 4/p14": {
+        "id": "Figure 4/p14",
+        "label": "Figure 4",
+        "title": "Diagnostic pathway for possible secondary MI",
+        "location": {
+          "page": 14,
+          "heading": [
+            0.077047,
+            0.770308,
+            0.201773,
+            0.783915
+          ],
+          "startTop": 0.088194
+        }
+      },
+      "Figure 6/p17": {
+        "id": "Figure 6/p17",
+        "label": "Figure 6",
+        "title": "Diagnostic pathway for possible procedure-related MI",
+        "location": {
+          "page": 17,
+          "heading": [
+            0.086571,
+            0.787808,
+            0.211868,
+            0.801415
+          ],
+          "startTop": 0.088194
+        }
+      }
+    },
+    "sections": {
+      "2026 Fifth Universal Definition of Myocardial Infarction/5": [
+        "Figure 1/p6",
+        "Table 1/p7",
+        "Table 2/p8"
+      ],
+      "2026 Fifth Universal Definition of Myocardial Infarction/7.2.1": [
+        "Figure 2/p11"
+      ],
+      "2026 Fifth Universal Definition of Myocardial Infarction/7.2.2": [
+        "Figure 4/p14"
+      ],
+      "2026 Fifth Universal Definition of Myocardial Infarction/7.2.3": [
+        "Figure 6/p17"
+      ]
+    }
+  }
+}

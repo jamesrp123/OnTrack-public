@@ -1,0 +1,13 @@
+build/
+build-email-mac/
+__pycache__/
+*.pyc
+*.xcuserstate
+xcuserdata/
+.DS_Store
+context/astra-log-*.txt
+App/GuidelinePDFs/
+
+# Private household values (kept in the private repo; see Personal.example.config)
+Shared/Personal.config
+Personal.config

@@ -1,0 +1,4295 @@
+{
+  "2026 ESC Heart Failure/2.1": {
+    "page": 11,
+    "heading": [
+      0.071428,
+      0.157599,
+      0.235399,
+      0.176498
+    ]
+  },
+  "2026 ESC Heart Failure/3": {
+    "page": 15,
+    "heading": [
+      0.071428,
+      0.768847,
+      0.436493,
+      0.791526
+    ]
+  },
+  "2026 ESC Heart Failure/3.1": {
+    "page": 15,
+    "heading": [
+      0.071428,
+      0.819813,
+      0.357044,
+      0.838712
+    ]
+  },
+  "2026 ESC Heart Failure/3.2": {
+    "page": 15,
+    "heading": [
+      0.519905,
+      0.892313,
+      0.838377,
+      0.911212
+    ]
+  },
+  "2026 ESC Heart Failure/3.3": {
+    "page": 16,
+    "heading": [
+      0.51038,
+      0.171313,
+      0.688991,
+      0.190212
+    ]
+  },
+  "2026 ESC Heart Failure/4": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.070204,
+      0.404566,
+      0.092883
+    ]
+  },
+  "2026 ESC Heart Failure/4.1": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.099813,
+      0.48579,
+      0.118712
+    ]
+  },
+  "2026 ESC Heart Failure/4.2": {
+    "page": 21,
+    "heading": [
+      0.071428,
+      0.231599,
+      0.437709,
+      0.250498
+    ]
+  },
+  "2026 ESC Heart Failure/4.3": {
+    "page": 21,
+    "heading": [
+      0.519905,
+      0.396956,
+      0.858283,
+      0.415855
+    ]
+  },
+  "2026 ESC Heart Failure/5": {
+    "page": 21,
+    "heading": [
+      0.519905,
+      0.685062,
+      0.928089,
+      0.70774
+    ]
+  },
+  "2026 ESC Heart Failure/5.1": {
+    "page": 21,
+    "heading": [
+      0.519905,
+      0.71467,
+      0.91008,
+      0.733569
+    ]
+  },
+  "2026 ESC Heart Failure/5.2": {
+    "page": 24,
+    "heading": [
+      0.51038,
+      0.715455,
+      0.919177,
+      0.734354
+    ]
+  },
+  "2026 ESC Heart Failure/5.3": {
+    "page": 25,
+    "heading": [
+      0.519905,
+      0.602527,
+      0.932282,
+      0.621426
+    ]
+  },
+  "2026 ESC Heart Failure/6": {
+    "page": 31,
+    "heading": [
+      0.071428,
+      0.762418,
+      0.4406,
+      0.785097
+    ]
+  },
+  "2026 ESC Heart Failure/6.1": {
+    "page": 31,
+    "heading": [
+      0.071428,
+      0.813384,
+      0.480544,
+      0.832283
+    ]
+  },
+  "2026 ESC Heart Failure/6.2": {
+    "page": 38,
+    "heading": [
+      0.061905,
+      0.494599,
+      0.418616,
+      0.513498
+    ]
+  },
+  "2026 ESC Heart Failure/7": {
+    "page": 42,
+    "heading": [
+      0.061905,
+      0.604419,
+      0.4239,
+      0.627098
+    ]
+  },
+  "2026 ESC Heart Failure/7.1": {
+    "page": 42,
+    "heading": [
+      0.061905,
+      0.631456,
+      0.373482,
+      0.650355
+    ]
+  },
+  "2026 ESC Heart Failure/7.2": {
+    "page": 42,
+    "heading": [
+      0.51038,
+      0.110741,
+      0.646469,
+      0.12964
+    ]
+  },
+  "2026 ESC Heart Failure/7.3": {
+    "page": 42,
+    "heading": [
+      0.51038,
+      0.559456,
+      0.748005,
+      0.578354
+    ]
+  },
+  "2026 ESC Heart Failure/7.4": {
+    "page": 44,
+    "heading": [
+      0.51038,
+      0.76417,
+      0.756354,
+      0.783069
+    ]
+  },
+  "2026 ESC Heart Failure/7.5": {
+    "page": 48,
+    "heading": [
+      0.061905,
+      0.071242,
+      0.205784,
+      0.09014
+    ]
+  },
+  "2026 ESC Heart Failure/8": {
+    "page": 52,
+    "heading": [
+      0.51038,
+      0.070204,
+      0.801041,
+      0.092883
+    ]
+  },
+  "2026 ESC Heart Failure/8.1": {
+    "page": 52,
+    "heading": [
+      0.51038,
+      0.099813,
+      0.929917,
+      0.118712
+    ]
+  },
+  "2026 ESC Heart Failure/8.2": {
+    "page": 54,
+    "heading": [
+      0.061905,
+      0.252028,
+      0.230982,
+      0.270926
+    ]
+  },
+  "2026 ESC Heart Failure/9": {
+    "page": 58,
+    "heading": [
+      0.51038,
+      0.412775,
+      0.870551,
+      0.435454
+    ]
+  },
+  "2026 ESC Heart Failure/9.1": {
+    "page": 58,
+    "heading": [
+      0.51038,
+      0.442313,
+      0.933483,
+      0.461212
+    ]
+  },
+  "2026 ESC Heart Failure/9.2": {
+    "page": 60,
+    "heading": [
+      0.51038,
+      0.377885,
+      0.825914,
+      0.396784
+    ]
+  },
+  "2026 ESC Heart Failure/9.3": {
+    "page": 62,
+    "heading": [
+      0.061905,
+      0.628599,
+      0.31422,
+      0.647498
+    ]
+  },
+  "2026 ESC Heart Failure/9.4": {
+    "page": 64,
+    "heading": [
+      0.51038,
+      0.262028,
+      0.68328,
+      0.280926
+    ]
+  },
+  "2026 ESC Heart Failure/9.5": {
+    "page": 64,
+    "heading": [
+      0.51038,
+      0.848813,
+      0.617365,
+      0.867712
+    ]
+  },
+  "2026 ESC Heart Failure/10": {
+    "page": 65,
+    "heading": [
+      0.071428,
+      0.442561,
+      0.495883,
+      0.465239
+    ]
+  },
+  "2026 ESC Heart Failure/10.1": {
+    "page": 65,
+    "heading": [
+      0.071428,
+      0.472099,
+      0.20249,
+      0.490998
+    ]
+  },
+  "2026 ESC Heart Failure/10.2": {
+    "page": 65,
+    "heading": [
+      0.519905,
+      0.703884,
+      0.660773,
+      0.722783
+    ]
+  },
+  "2026 ESC Heart Failure/10.3": {
+    "page": 66,
+    "heading": [
+      0.061905,
+      0.539884,
+      0.335553,
+      0.558783
+    ]
+  },
+  "2026 ESC Heart Failure/10.4": {
+    "page": 66,
+    "heading": [
+      0.51038,
+      0.742671,
+      0.831279,
+      0.76157
+    ]
+  },
+  "2026 ESC Heart Failure/10.5": {
+    "page": 67,
+    "heading": [
+      0.519905,
+      0.347671,
+      0.642967,
+      0.366569
+    ]
+  },
+  "2026 ESC Heart Failure/10.6": {
+    "page": 67,
+    "heading": [
+      0.519905,
+      0.743814,
+      0.901036,
+      0.762712
+    ]
+  },
+  "2026 ESC Heart Failure/10.7": {
+    "page": 68,
+    "heading": [
+      0.51038,
+      0.071242,
+      0.890243,
+      0.09014
+    ]
+  },
+  "2026 ESC Heart Failure/10.8": {
+    "page": 68,
+    "heading": [
+      0.51038,
+      0.520599,
+      0.627709,
+      0.539497
+    ]
+  },
+  "2026 ESC Heart Failure/10.9": {
+    "page": 69,
+    "heading": [
+      0.071428,
+      0.071242,
+      0.36867,
+      0.09014
+    ]
+  },
+  "2026 ESC Heart Failure/11": {
+    "page": 69,
+    "heading": [
+      0.071428,
+      0.801561,
+      0.370677,
+      0.82424
+    ]
+  },
+  "2026 ESC Heart Failure/11.1": {
+    "page": 69,
+    "heading": [
+      0.071428,
+      0.873956,
+      0.492849,
+      0.892855
+    ]
+  },
+  "2026 ESC Heart Failure/11.2": {
+    "page": 71,
+    "heading": [
+      0.071428,
+      0.071242,
+      0.432109,
+      0.09014
+    ]
+  },
+  "2026 ESC Heart Failure/11.3": {
+    "page": 71,
+    "heading": [
+      0.071428,
+      0.400671,
+      0.447081,
+      0.419569
+    ]
+  },
+  "2026 ESC Heart Failure/11.4": {
+    "page": 71,
+    "heading": [
+      0.519905,
+      0.071242,
+      0.845867,
+      0.09014
+    ]
+  },
+  "2026 ESC Heart Failure/11.5": {
+    "page": 72,
+    "heading": [
+      0.061905,
+      0.660384,
+      0.262472,
+      0.679283
+    ]
+  },
+  "2026 ESC Heart Failure/11.6": {
+    "page": 72,
+    "heading": [
+      0.51038,
+      0.744528,
+      0.762471,
+      0.763427
+    ]
+  },
+  "2026 ESC Heart Failure/12": {
+    "page": 74,
+    "heading": [
+      0.061905,
+      0.527633,
+      0.321909,
+      0.550312
+    ]
+  },
+  "2026 ESC Heart Failure/12.1": {
+    "page": 74,
+    "heading": [
+      0.061905,
+      0.55717,
+      0.379137,
+      0.576069
+    ]
+  },
+  "2026 ESC Heart Failure/12.2": {
+    "page": 74,
+    "heading": [
+      0.51038,
+      0.317671,
+      0.738392,
+      0.336569
+    ]
+  },
+  "2026 ESC Heart Failure/12.3": {
+    "page": 74,
+    "heading": [
+      0.51038,
+      0.585171,
+      0.681591,
+      0.604069
+    ]
+  },
+  "2026 ESC Heart Failure/12.4": {
+    "page": 77,
+    "heading": [
+      0.071428,
+      0.512456,
+      0.240183,
+      0.531354
+    ]
+  },
+  "2026 ESC Heart Failure/12.5": {
+    "page": 77,
+    "heading": [
+      0.519905,
+      0.116313,
+      0.861744,
+      0.135211
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/2.1": {
+    "page": 9,
+    "heading": [
+      0.071428,
+      0.28152,
+      0.248805,
+      0.297269
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/3": {
+    "page": 15,
+    "heading": [
+      0.071428,
+      0.770508,
+      0.497012,
+      0.789407
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/3.1": {
+    "page": 15,
+    "heading": [
+      0.071428,
+      0.820733,
+      0.378473,
+      0.836482
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/4": {
+    "page": 18,
+    "heading": [
+      0.061905,
+      0.32158,
+      0.485595,
+      0.340478
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/4.1": {
+    "page": 18,
+    "heading": [
+      0.51038,
+      0.177091,
+      0.789496,
+      0.19284
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/4.2": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.119377,
+      0.465178,
+      0.135126
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/4.3": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.313163,
+      0.469447,
+      0.328912
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/4.4": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.496305,
+      0.476802,
+      0.512054
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/4.5": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.737305,
+      0.485939,
+      0.753054
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/5": {
+    "page": 19,
+    "heading": [
+      0.519905,
+      0.214795,
+      0.907318,
+      0.233694
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/5.1": {
+    "page": 19,
+    "heading": [
+      0.519905,
+      0.26502,
+      0.767654,
+      0.280769
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/5.2": {
+    "page": 19,
+    "heading": [
+      0.519905,
+      0.447519,
+      0.939919,
+      0.463268
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/5.3": {
+    "page": 20,
+    "heading": [
+      0.51038,
+      0.838377,
+      0.673656,
+      0.854126
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/5.4": {
+    "page": 21,
+    "heading": [
+      0.071428,
+      0.18059,
+      0.27596,
+      0.196339
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/5.5": {
+    "page": 21,
+    "heading": [
+      0.071428,
+      0.50809,
+      0.34048,
+      0.523839
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/5.6": {
+    "page": 21,
+    "heading": [
+      0.519905,
+      0.223876,
+      0.8896,
+      0.239625
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/6": {
+    "page": 21,
+    "heading": [
+      0.519905,
+      0.70508,
+      0.871738,
+      0.723979
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/6.1": {
+    "page": 21,
+    "heading": [
+      0.519905,
+      0.776662,
+      0.864131,
+      0.792411
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/6.2": {
+    "page": 23,
+    "heading": [
+      0.071428,
+      0.432662,
+      0.283988,
+      0.448411
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/6.3": {
+    "page": 23,
+    "heading": [
+      0.519905,
+      0.780376,
+      0.858934,
+      0.796125
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/6.4": {
+    "page": 24,
+    "heading": [
+      0.061905,
+      0.394591,
+      0.415882,
+      0.41034
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/6.5": {
+    "page": 24,
+    "heading": [
+      0.061905,
+      0.631805,
+      0.452962,
+      0.647554
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/6.6": {
+    "page": 24,
+    "heading": [
+      0.51038,
+      0.305448,
+      0.695622,
+      0.321197
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/7": {
+    "page": 24,
+    "heading": [
+      0.51038,
+      0.516724,
+      0.786731,
+      0.535622
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/7.1": {
+    "page": 24,
+    "heading": [
+      0.51038,
+      0.545448,
+      0.805083,
+      0.561197
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/7.2": {
+    "page": 24,
+    "heading": [
+      0.51038,
+      0.708019,
+      0.661183,
+      0.723768
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/7.3": {
+    "page": 26,
+    "heading": [
+      0.061905,
+      0.20809,
+      0.267982,
+      0.223839
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/7.4": {
+    "page": 26,
+    "heading": [
+      0.061905,
+      0.418234,
+      0.382369,
+      0.433983
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/7.5": {
+    "page": 26,
+    "heading": [
+      0.51038,
+      0.765948,
+      0.657151,
+      0.781697
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/7.6": {
+    "page": 28,
+    "heading": [
+      0.061905,
+      0.234234,
+      0.377336,
+      0.249983
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/8": {
+    "page": 28,
+    "heading": [
+      0.51038,
+      0.440508,
+      0.72565,
+      0.459407
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/8.1": {
+    "page": 28,
+    "heading": [
+      0.51038,
+      0.469234,
+      0.805083,
+      0.484983
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/8.2": {
+    "page": 28,
+    "heading": [
+      0.51038,
+      0.67559,
+      0.661183,
+      0.691339
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/8.3": {
+    "page": 29,
+    "heading": [
+      0.519905,
+      0.881876,
+      0.725886,
+      0.897625
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/8.4": {
+    "page": 31,
+    "heading": [
+      0.071428,
+      0.268448,
+      0.382368,
+      0.284197
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/8.5": {
+    "page": 33,
+    "heading": [
+      0.071428,
+      0.447233,
+      0.308088,
+      0.462982
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/8.6": {
+    "page": 37,
+    "heading": [
+      0.071428,
+      0.392805,
+      0.218199,
+      0.408554
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/9": {
+    "page": 37,
+    "heading": [
+      0.071428,
+      0.801437,
+      0.342825,
+      0.820335
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/9.1": {
+    "page": 37,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.850291,
+      0.091054
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/9.2": {
+    "page": 41,
+    "heading": [
+      0.519905,
+      0.276948,
+      0.873814,
+      0.292696
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/10": {
+    "page": 45,
+    "heading": [
+      0.519905,
+      0.631866,
+      0.744508,
+      0.650765
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/10.1": {
+    "page": 45,
+    "heading": [
+      0.519905,
+      0.660591,
+      0.826512,
+      0.67634
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/10.2": {
+    "page": 45,
+    "heading": [
+      0.519905,
+      0.85002,
+      0.837961,
+      0.865769
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/10.3": {
+    "page": 46,
+    "heading": [
+      0.51038,
+      0.704233,
+      0.905284,
+      0.719982
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/11": {
+    "page": 48,
+    "heading": [
+      0.51038,
+      0.403866,
+      0.835968,
+      0.422765
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/11.1": {
+    "page": 48,
+    "heading": [
+      0.51038,
+      0.432662,
+      0.816987,
+      0.448411
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/11.2": {
+    "page": 49,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.234135,
+      0.091054
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/11.3": {
+    "page": 49,
+    "heading": [
+      0.519905,
+      0.499019,
+      0.737792,
+      0.514767
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/11.4": {
+    "page": 49,
+    "heading": [
+      0.519905,
+      0.666805,
+      0.852273,
+      0.682554
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/12": {
+    "page": 53,
+    "heading": [
+      0.519905,
+      0.669794,
+      0.784413,
+      0.688693
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/12.1": {
+    "page": 53,
+    "heading": [
+      0.519905,
+      0.698519,
+      0.826512,
+      0.714268
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/12.2": {
+    "page": 53,
+    "heading": [
+      0.519905,
+      0.881876,
+      0.682517,
+      0.897625
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/12.3": {
+    "page": 54,
+    "heading": [
+      0.061905,
+      0.132305,
+      0.279791,
+      0.148054
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/12.4": {
+    "page": 54,
+    "heading": [
+      0.061905,
+      0.208733,
+      0.394273,
+      0.224482
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/13": {
+    "page": 54,
+    "heading": [
+      0.061905,
+      0.730223,
+      0.44074,
+      0.749122
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/13.1": {
+    "page": 54,
+    "heading": [
+      0.061905,
+      0.780376,
+      0.439949,
+      0.796125
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/13.2": {
+    "page": 54,
+    "heading": [
+      0.51038,
+      0.075305,
+      0.892815,
+      0.091054
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/13.3": {
+    "page": 54,
+    "heading": [
+      0.51038,
+      0.616234,
+      0.842748,
+      0.631983
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/13.4": {
+    "page": 56,
+    "heading": [
+      0.51038,
+      0.38459,
+      0.668961,
+      0.400339
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/14": {
+    "page": 56,
+    "heading": [
+      0.51038,
+      0.483938,
+      0.909787,
+      0.502837
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/14.1": {
+    "page": 56,
+    "heading": [
+      0.51038,
+      0.534162,
+      0.828713,
+      0.54991
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/14.2": {
+    "page": 57,
+    "heading": [
+      0.071428,
+      0.675162,
+      0.495709,
+      0.690911
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/14.3": {
+    "page": 57,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.930812,
+      0.091054
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/14.4": {
+    "page": 63,
+    "heading": [
+      0.071428,
+      0.344376,
+      0.450143,
+      0.360125
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/15": {
+    "page": 66,
+    "heading": [
+      0.061905,
+      0.679295,
+      0.349622,
+      0.698194
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/15.1": {
+    "page": 66,
+    "heading": [
+      0.061905,
+      0.867376,
+      0.369316,
+      0.883125
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/15.2": {
+    "page": 66,
+    "heading": [
+      0.51038,
+      0.80659,
+      0.773609,
+      0.822339
+    ]
+  },
+  "2025 ESC-EACTS Valvular Heart Disease/15.3": {
+    "page": 68,
+    "heading": [
+      0.061905,
+      0.142733,
+      0.382831,
+      0.158482
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/2.1": {
+    "page": 9,
+    "heading": [
+      0.061905,
+      0.075305,
+      0.23317,
+      0.091054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/3": {
+    "page": 13,
+    "heading": [
+      0.061905,
+      0.672295,
+      0.453278,
+      0.691194
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/3.1": {
+    "page": 13,
+    "heading": [
+      0.061905,
+      0.701019,
+      0.440955,
+      0.716768
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/3.2": {
+    "page": 14,
+    "heading": [
+      0.519905,
+      0.808591,
+      0.818764,
+      0.82434
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/3.3": {
+    "page": 15,
+    "heading": [
+      0.061905,
+      0.534091,
+      0.401908,
+      0.54984
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/3.4": {
+    "page": 15,
+    "heading": [
+      0.51038,
+      0.363733,
+      0.877144,
+      0.379482
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/3.5": {
+    "page": 16,
+    "heading": [
+      0.519905,
+      0.686448,
+      0.914288,
+      0.702197
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/3.6": {
+    "page": 17,
+    "heading": [
+      0.51038,
+      0.349805,
+      0.684974,
+      0.365554
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/4": {
+    "page": 17,
+    "heading": [
+      0.51038,
+      0.535509,
+      0.802765,
+      0.554408
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/4.1": {
+    "page": 17,
+    "heading": [
+      0.51038,
+      0.585662,
+      0.926287,
+      0.601411
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/4.2": {
+    "page": 19,
+    "heading": [
+      0.061905,
+      0.685305,
+      0.333148,
+      0.701054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5": {
+    "page": 25,
+    "heading": [
+      0.061905,
+      0.07508,
+      0.47701,
+      0.093979
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5.1": {
+    "page": 26,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.703109,
+      0.091054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5.2": {
+    "page": 26,
+    "heading": [
+      0.519905,
+      0.447233,
+      0.694596,
+      0.462982
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5.3": {
+    "page": 27,
+    "heading": [
+      0.061905,
+      0.596234,
+      0.351495,
+      0.611983
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5.4": {
+    "page": 27,
+    "heading": [
+      0.51038,
+      0.120162,
+      0.634683,
+      0.135911
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5.5": {
+    "page": 27,
+    "heading": [
+      0.51038,
+      0.474091,
+      0.810896,
+      0.48984
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5.6": {
+    "page": 27,
+    "heading": [
+      0.51038,
+      0.81359,
+      0.733401,
+      0.829339
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/5.7": {
+    "page": 28,
+    "heading": [
+      0.071428,
+      0.163162,
+      0.265066,
+      0.178911
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6": {
+    "page": 28,
+    "heading": [
+      0.071428,
+      0.463938,
+      0.36029,
+      0.482837
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6.1": {
+    "page": 28,
+    "heading": [
+      0.071428,
+      0.514091,
+      0.41026,
+      0.52984
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6.2": {
+    "page": 30,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.311718,
+      0.091054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6.3": {
+    "page": 33,
+    "heading": [
+      0.061905,
+      0.284662,
+      0.471476,
+      0.300411
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6.4": {
+    "page": 33,
+    "heading": [
+      0.51038,
+      0.075305,
+      0.934707,
+      0.091054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6.5": {
+    "page": 33,
+    "heading": [
+      0.51038,
+      0.863519,
+      0.904091,
+      0.879268
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6.6": {
+    "page": 34,
+    "heading": [
+      0.519905,
+      0.345733,
+      0.944178,
+      0.361482
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/6.7": {
+    "page": 35,
+    "heading": [
+      0.061905,
+      0.458804,
+      0.236969,
+      0.474553
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/7": {
+    "page": 38,
+    "heading": [
+      0.071428,
+      0.765509,
+      0.46446,
+      0.784408
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/7.1": {
+    "page": 38,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.939669,
+      0.091054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/7.2": {
+    "page": 40,
+    "heading": [
+      0.519905,
+      0.422376,
+      0.939766,
+      0.438125
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/8": {
+    "page": 48,
+    "heading": [
+      0.519905,
+      0.794652,
+      0.87961,
+      0.813551
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/8.1": {
+    "page": 49,
+    "heading": [
+      0.061905,
+      0.54902,
+      0.431623,
+      0.564769
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/8.2": {
+    "page": 49,
+    "heading": [
+      0.51038,
+      0.193805,
+      0.877723,
+      0.209554
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/8.3": {
+    "page": 49,
+    "heading": [
+      0.51038,
+      0.606948,
+      0.714588,
+      0.622697
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/8.4": {
+    "page": 50,
+    "heading": [
+      0.071428,
+      0.838305,
+      0.485802,
+      0.854054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9": {
+    "page": 51,
+    "heading": [
+      0.061905,
+      0.485009,
+      0.487412,
+      0.503908
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.1": {
+    "page": 51,
+    "heading": [
+      0.061905,
+      0.645734,
+      0.406431,
+      0.661483
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.2": {
+    "page": 51,
+    "heading": [
+      0.51038,
+      0.163805,
+      0.859484,
+      0.179554
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.3": {
+    "page": 53,
+    "heading": [
+      0.51038,
+      0.466519,
+      0.841827,
+      0.482268
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.4": {
+    "page": 53,
+    "heading": [
+      0.51038,
+      0.817305,
+      0.837707,
+      0.833054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.5": {
+    "page": 54,
+    "heading": [
+      0.071428,
+      0.881876,
+      0.444574,
+      0.897625
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.6": {
+    "page": 55,
+    "heading": [
+      0.061905,
+      0.287734,
+      0.470716,
+      0.303483
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.7": {
+    "page": 55,
+    "heading": [
+      0.51038,
+      0.660519,
+      0.858512,
+      0.676268
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.8": {
+    "page": 56,
+    "heading": [
+      0.071428,
+      0.50509,
+      0.392634,
+      0.520839
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.9": {
+    "page": 57,
+    "heading": [
+      0.061905,
+      0.075305,
+      0.474685,
+      0.091054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.10": {
+    "page": 57,
+    "heading": [
+      0.061905,
+      0.809376,
+      0.445887,
+      0.825125
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.11": {
+    "page": 57,
+    "heading": [
+      0.51038,
+      0.497591,
+      0.786227,
+      0.51334
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.12": {
+    "page": 58,
+    "heading": [
+      0.071428,
+      0.192305,
+      0.32172,
+      0.208054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.13": {
+    "page": 58,
+    "heading": [
+      0.071428,
+      0.705376,
+      0.479517,
+      0.721125
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/9.14": {
+    "page": 58,
+    "heading": [
+      0.519905,
+      0.209305,
+      0.82726,
+      0.225054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/10": {
+    "page": 58,
+    "heading": [
+      0.519905,
+      0.715509,
+      0.94543,
+      0.734408
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/10.1": {
+    "page": 58,
+    "heading": [
+      0.519905,
+      0.744233,
+      0.772099,
+      0.759982
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/10.2": {
+    "page": 59,
+    "heading": [
+      0.51038,
+      0.075305,
+      0.791145,
+      0.091054
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/10.3": {
+    "page": 60,
+    "heading": [
+      0.519905,
+      0.454519,
+      0.848765,
+      0.470268
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/10.4": {
+    "page": 62,
+    "heading": [
+      0.071428,
+      0.411948,
+      0.48324,
+      0.427697
+    ]
+  },
+  "2024 ESC Atrial Fibrillation/10.5": {
+    "page": 62,
+    "heading": [
+      0.519905,
+      0.809376,
+      0.834003,
+      0.825125
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/3": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.422794,
+      0.485012,
+      0.441693
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/3.1": {
+    "page": 19,
+    "heading": [
+      0.071428,
+      0.863948,
+      0.480319,
+      0.879697
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/3.2": {
+    "page": 23,
+    "heading": [
+      0.519905,
+      0.431876,
+      0.83446,
+      0.447625
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/3.3": {
+    "page": 27,
+    "heading": [
+      0.519905,
+      0.320376,
+      0.89506,
+      0.336125
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/3.4": {
+    "page": 40,
+    "heading": [
+      0.51038,
+      0.881805,
+      0.778552,
+      0.897554
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/4": {
+    "page": 41,
+    "heading": [
+      0.071428,
+      0.34208,
+      0.431463,
+      0.360979
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/4.1": {
+    "page": 41,
+    "heading": [
+      0.071428,
+      0.370876,
+      0.383764,
+      0.386625
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/4.2": {
+    "page": 43,
+    "heading": [
+      0.519905,
+      0.632662,
+      0.944241,
+      0.648411
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/4.3": {
+    "page": 46,
+    "heading": [
+      0.061905,
+      0.208877,
+      0.481106,
+      0.224625
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/4.4": {
+    "page": 55,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.944224,
+      0.091054
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/5": {
+    "page": 64,
+    "heading": [
+      0.061905,
+      0.07508,
+      0.388385,
+      0.093979
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/5.1": {
+    "page": 64,
+    "heading": [
+      0.061905,
+      0.125305,
+      0.452105,
+      0.141054
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/5.2": {
+    "page": 65,
+    "heading": [
+      0.071428,
+      0.672304,
+      0.340427,
+      0.688053
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/5.3": {
+    "page": 71,
+    "heading": [
+      0.519905,
+      0.384162,
+      0.857393,
+      0.399911
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/5.4": {
+    "page": 74,
+    "heading": [
+      0.061905,
+      0.794233,
+      0.483162,
+      0.809982
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/6": {
+    "page": 75,
+    "heading": [
+      0.071428,
+      0.07508,
+      0.465967,
+      0.093979
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/6.1": {
+    "page": 75,
+    "heading": [
+      0.071428,
+      0.103876,
+      0.315945,
+      0.119625
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/6.2": {
+    "page": 75,
+    "heading": [
+      0.519905,
+      0.526877,
+      0.837717,
+      0.542626
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/6.3": {
+    "page": 78,
+    "heading": [
+      0.51038,
+      0.712804,
+      0.878366,
+      0.728553
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/6.4": {
+    "page": 81,
+    "heading": [
+      0.071428,
+      0.731447,
+      0.368232,
+      0.747196
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/6.5": {
+    "page": 82,
+    "heading": [
+      0.061905,
+      0.559234,
+      0.353391,
+      0.574983
+    ]
+  },
+  "2024 ESC Chronic Coronary Syndromes/6.6": {
+    "page": 83,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.473768,
+      0.091054
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/4": {
+    "page": 21,
+    "heading": [
+      0.061905,
+      0.335938,
+      0.450355,
+      0.354836
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/4.1": {
+    "page": 21,
+    "heading": [
+      0.061905,
+      0.364662,
+      0.242399,
+      0.380411
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/4.2": {
+    "page": 22,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.235805,
+      0.091054
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/5": {
+    "page": 23,
+    "heading": [
+      0.061905,
+      0.257152,
+      0.48426,
+      0.276051
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/5.1": {
+    "page": 23,
+    "heading": [
+      0.061905,
+      0.35209,
+      0.47594,
+      0.367839
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/5.2": {
+    "page": 23,
+    "heading": [
+      0.061905,
+      0.671448,
+      0.389735,
+      0.687196
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/5.3": {
+    "page": 24,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.466536,
+      0.091054
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/5.4": {
+    "page": 25,
+    "heading": [
+      0.51038,
+      0.55909,
+      0.785821,
+      0.574839
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/6": {
+    "page": 30,
+    "heading": [
+      0.071428,
+      0.51408,
+      0.364725,
+      0.532979
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/6.1": {
+    "page": 30,
+    "heading": [
+      0.071428,
+      0.585662,
+      0.47806,
+      0.601411
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/6.2": {
+    "page": 31,
+    "heading": [
+      0.061905,
+      0.502234,
+      0.392505,
+      0.517983
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/7": {
+    "page": 31,
+    "heading": [
+      0.51038,
+      0.57458,
+      0.872625,
+      0.593479
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/7.1": {
+    "page": 31,
+    "heading": [
+      0.51038,
+      0.659734,
+      0.922677,
+      0.675483
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/7.2": {
+    "page": 34,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.489878,
+      0.091054
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/8": {
+    "page": 37,
+    "heading": [
+      0.061905,
+      0.266652,
+      0.409985,
+      0.285551
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/8.1": {
+    "page": 37,
+    "heading": [
+      0.061905,
+      0.295448,
+      0.469202,
+      0.311197
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/8.2": {
+    "page": 53,
+    "heading": [
+      0.51038,
+      0.075305,
+      0.894575,
+      0.091054
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/8.3": {
+    "page": 59,
+    "heading": [
+      0.51038,
+      0.747947,
+      0.792388,
+      0.763696
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/9": {
+    "page": 65,
+    "heading": [
+      0.061905,
+      0.846437,
+      0.167897,
+      0.865336
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/9.1": {
+    "page": 65,
+    "heading": [
+      0.061905,
+      0.875162,
+      0.457726,
+      0.890911
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/9.2": {
+    "page": 66,
+    "heading": [
+      0.071428,
+      0.298805,
+      0.295167,
+      0.314554
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/9.3": {
+    "page": 81,
+    "heading": [
+      0.51038,
+      0.353091,
+      0.883607,
+      0.36884
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/10": {
+    "page": 100,
+    "heading": [
+      0.519905,
+      0.07508,
+      0.945425,
+      0.093979
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/10.1": {
+    "page": 100,
+    "heading": [
+      0.519905,
+      0.125305,
+      0.927076,
+      0.141054
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/10.2": {
+    "page": 109,
+    "heading": [
+      0.061905,
+      0.075305,
+      0.421094,
+      0.091054
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/10.3": {
+    "page": 111,
+    "heading": [
+      0.061905,
+      0.544591,
+      0.470991,
+      0.56034
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/11": {
+    "page": 113,
+    "heading": [
+      0.51038,
+      0.07508,
+      0.934356,
+      0.093979
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/11.1": {
+    "page": 113,
+    "heading": [
+      0.51038,
+      0.16809,
+      0.77078,
+      0.183839
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/11.2": {
+    "page": 114,
+    "heading": [
+      0.519905,
+      0.878091,
+      0.941248,
+      0.893839
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/11.3": {
+    "page": 115,
+    "heading": [
+      0.061905,
+      0.303233,
+      0.457336,
+      0.318982
+    ]
+  },
+  "2024 ESC Peripheral Arterial and Aortic Diseases/11.4": {
+    "page": 115,
+    "heading": [
+      0.061905,
+      0.463591,
+      0.48623,
+      0.47934
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/2.1": {
+    "page": 9,
+    "heading": [
+      0.080667,
+      0.519002,
+      0.245736,
+      0.53475
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/3": {
+    "page": 15,
+    "heading": [
+      0.080667,
+      0.073738,
+      0.238939,
+      0.093701
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/3.1": {
+    "page": 15,
+    "heading": [
+      0.080667,
+      0.106145,
+      0.446187,
+      0.121894
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/3.2": {
+    "page": 15,
+    "heading": [
+      0.080667,
+      0.722287,
+      0.334013,
+      0.738036
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/3.3": {
+    "page": 15,
+    "heading": [
+      0.524571,
+      0.150573,
+      0.648231,
+      0.166322
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/3.4": {
+    "page": 15,
+    "heading": [
+      0.524571,
+      0.28943,
+      0.754904,
+      0.305179
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/3.5": {
+    "page": 15,
+    "heading": [
+      0.524571,
+      0.609787,
+      0.652137,
+      0.625536
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/4": {
+    "page": 15,
+    "heading": [
+      0.524571,
+      0.799302,
+      0.927723,
+      0.818201
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/4.1": {
+    "page": 15,
+    "heading": [
+      0.524571,
+      0.87343,
+      0.901452,
+      0.889179
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/4.2": {
+    "page": 16,
+    "heading": [
+      0.07219,
+      0.499859,
+      0.448966,
+      0.515608
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/4.3": {
+    "page": 16,
+    "heading": [
+      0.07219,
+      0.809787,
+      0.396848,
+      0.825536
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/4.4": {
+    "page": 16,
+    "heading": [
+      0.51619,
+      0.51343,
+      0.901555,
+      0.529179
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/4.5": {
+    "page": 16,
+    "heading": [
+      0.51619,
+      0.852002,
+      0.9084,
+      0.86775
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/5": {
+    "page": 18,
+    "heading": [
+      0.07219,
+      0.53473,
+      0.413228,
+      0.553629
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/5.1": {
+    "page": 18,
+    "heading": [
+      0.07219,
+      0.58743,
+      0.272705,
+      0.603179
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/5.2": {
+    "page": 22,
+    "heading": [
+      0.07219,
+      0.571187,
+      0.398759,
+      0.587822
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/6": {
+    "page": 31,
+    "heading": [
+      0.524571,
+      0.357087,
+      0.851699,
+      0.375986
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/6.1": {
+    "page": 31,
+    "heading": [
+      0.524571,
+      0.409859,
+      0.760657,
+      0.425608
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/6.2": {
+    "page": 38,
+    "heading": [
+      0.51619,
+      0.325787,
+      0.80009,
+      0.341536
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/7": {
+    "page": 48,
+    "heading": [
+      0.07219,
+      0.633302,
+      0.362831,
+      0.6522
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/7.1": {
+    "page": 48,
+    "heading": [
+      0.07219,
+      0.749401,
+      0.439601,
+      0.766036
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/7.2": {
+    "page": 77,
+    "heading": [
+      0.080667,
+      0.629287,
+      0.375611,
+      0.645036
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/8": {
+    "page": 92,
+    "heading": [
+      0.07219,
+      0.074802,
+      0.412598,
+      0.093701
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/8.1": {
+    "page": 92,
+    "heading": [
+      0.07219,
+      0.127573,
+      0.462049,
+      0.143322
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/8.2": {
+    "page": 93,
+    "heading": [
+      0.080667,
+      0.075073,
+      0.339725,
+      0.090822
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/8.3": {
+    "page": 93,
+    "heading": [
+      0.080667,
+      0.631502,
+      0.444277,
+      0.64725
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/8.4": {
+    "page": 94,
+    "heading": [
+      0.07219,
+      0.074187,
+      0.458248,
+      0.090822
+    ]
+  },
+  "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death/8.5": {
+    "page": 94,
+    "heading": [
+      0.07219,
+      0.477216,
+      0.465639,
+      0.492965
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/3": {
+    "page": 13,
+    "heading": [
+      0.524571,
+      0.805646,
+      0.687873,
+      0.824545
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/3.1": {
+    "page": 13,
+    "heading": [
+      0.524571,
+      0.836705,
+      0.694214,
+      0.852454
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/3.2": {
+    "page": 14,
+    "heading": [
+      0.072857,
+      0.857491,
+      0.258702,
+      0.87324
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/3.3": {
+    "page": 14,
+    "heading": [
+      0.516952,
+      0.746633,
+      0.906778,
+      0.762382
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/3.4": {
+    "page": 15,
+    "heading": [
+      0.524571,
+      0.557848,
+      0.904366,
+      0.573597
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/3.5": {
+    "page": 16,
+    "heading": [
+      0.516952,
+      0.206491,
+      0.700313,
+      0.22224
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/4": {
+    "page": 16,
+    "heading": [
+      0.516952,
+      0.414717,
+      0.885692,
+      0.433616
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/4.1": {
+    "page": 16,
+    "heading": [
+      0.516952,
+      0.510062,
+      0.877206,
+      0.525811
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/4.2": {
+    "page": 18,
+    "heading": [
+      0.516952,
+      0.476205,
+      0.737243,
+      0.491954
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/4.3": {
+    "page": 18,
+    "heading": [
+      0.516952,
+      0.674848,
+      0.785063,
+      0.690597
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/4.4": {
+    "page": 21,
+    "heading": [
+      0.524571,
+      0.479777,
+      0.773907,
+      0.495525
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/4.5": {
+    "page": 22,
+    "heading": [
+      0.072857,
+      0.078348,
+      0.340414,
+      0.094097
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/5": {
+    "page": 23,
+    "heading": [
+      0.080476,
+      0.694503,
+      0.461924,
+      0.713402
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/5.1": {
+    "page": 23,
+    "heading": [
+      0.080476,
+      0.746991,
+      0.439017,
+      0.762739
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/5.2": {
+    "page": 26,
+    "heading": [
+      0.072857,
+      0.796919,
+      0.423721,
+      0.812668
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/5.3": {
+    "page": 28,
+    "heading": [
+      0.072857,
+      0.263062,
+      0.4168,
+      0.278811
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/5.4": {
+    "page": 30,
+    "heading": [
+      0.072857,
+      0.074634,
+      0.352125,
+      0.090383
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/5.5": {
+    "page": 32,
+    "heading": [
+      0.072857,
+      0.813919,
+      0.308767,
+      0.829668
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6": {
+    "page": 32,
+    "heading": [
+      0.516952,
+      0.634788,
+      0.848152,
+      0.653687
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6.1": {
+    "page": 32,
+    "heading": [
+      0.516952,
+      0.687276,
+      0.836003,
+      0.703025
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6.2": {
+    "page": 33,
+    "heading": [
+      0.080476,
+      0.731562,
+      0.322981,
+      0.747311
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6.3": {
+    "page": 35,
+    "heading": [
+      0.080476,
+      0.078348,
+      0.383447,
+      0.094097
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6.4": {
+    "page": 37,
+    "heading": [
+      0.080476,
+      0.834848,
+      0.375003,
+      0.850597
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6.5": {
+    "page": 38,
+    "heading": [
+      0.072857,
+      0.074634,
+      0.451298,
+      0.090383
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6.6": {
+    "page": 38,
+    "heading": [
+      0.072857,
+      0.818205,
+      0.395925,
+      0.833954
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/6.7": {
+    "page": 39,
+    "heading": [
+      0.080476,
+      0.819848,
+      0.440779,
+      0.835597
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/7": {
+    "page": 40,
+    "heading": [
+      0.072857,
+      0.62336,
+      0.432594,
+      0.642259
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/7.1": {
+    "page": 40,
+    "heading": [
+      0.072857,
+      0.751705,
+      0.23935,
+      0.767454
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/7.2": {
+    "page": 40,
+    "heading": [
+      0.516952,
+      0.505705,
+      0.725253,
+      0.521454
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/7.3": {
+    "page": 43,
+    "heading": [
+      0.080476,
+      0.229777,
+      0.417534,
+      0.245525
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/7.4": {
+    "page": 43,
+    "heading": [
+      0.524571,
+      0.247491,
+      0.7123,
+      0.26324
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8": {
+    "page": 44,
+    "heading": [
+      0.072857,
+      0.575074,
+      0.465776,
+      0.593973
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8.1": {
+    "page": 44,
+    "heading": [
+      0.072857,
+      0.627562,
+      0.468137,
+      0.643311
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8.2": {
+    "page": 44,
+    "heading": [
+      0.516952,
+      0.791776,
+      0.864767,
+      0.807525
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8.3": {
+    "page": 46,
+    "heading": [
+      0.516952,
+      0.250348,
+      0.872206,
+      0.266097
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8.4": {
+    "page": 48,
+    "heading": [
+      0.072857,
+      0.833919,
+      0.375742,
+      0.849668
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8.5": {
+    "page": 49,
+    "heading": [
+      0.524571,
+      0.378277,
+      0.779824,
+      0.394025
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8.6": {
+    "page": 50,
+    "heading": [
+      0.072857,
+      0.812134,
+      0.32733,
+      0.827882
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/8.7": {
+    "page": 52,
+    "heading": [
+      0.072857,
+      0.828991,
+      0.383293,
+      0.84474
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9": {
+    "page": 52,
+    "heading": [
+      0.516952,
+      0.250789,
+      0.916734,
+      0.269688
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.1": {
+    "page": 52,
+    "heading": [
+      0.516952,
+      0.324705,
+      0.779429,
+      0.340454
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.2": {
+    "page": 52,
+    "heading": [
+      0.516952,
+      0.613991,
+      0.767691,
+      0.62974
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.3": {
+    "page": 52,
+    "heading": [
+      0.516952,
+      0.842991,
+      0.867977,
+      0.85874
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.4": {
+    "page": 53,
+    "heading": [
+      0.080476,
+      0.191419,
+      0.425221,
+      0.207168
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.5": {
+    "page": 53,
+    "heading": [
+      0.524571,
+      0.282134,
+      0.69805,
+      0.297883
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.6": {
+    "page": 54,
+    "heading": [
+      0.072857,
+      0.358562,
+      0.304288,
+      0.374311
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.7": {
+    "page": 54,
+    "heading": [
+      0.516952,
+      0.131419,
+      0.684358,
+      0.147168
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/9.8": {
+    "page": 54,
+    "heading": [
+      0.516952,
+      0.706348,
+      0.691157,
+      0.722097
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/10": {
+    "page": 55,
+    "heading": [
+      0.524571,
+      0.34186,
+      0.851283,
+      0.360759
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/10.1": {
+    "page": 55,
+    "heading": [
+      0.524571,
+      0.415777,
+      0.792831,
+      0.431525
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/10.2": {
+    "page": 56,
+    "heading": [
+      0.072857,
+      0.246705,
+      0.33751,
+      0.262454
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11": {
+    "page": 57,
+    "heading": [
+      0.080476,
+      0.815289,
+      0.447569,
+      0.834187
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11.1": {
+    "page": 57,
+    "heading": [
+      0.524571,
+      0.204919,
+      0.872753,
+      0.220668
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11.2": {
+    "page": 59,
+    "heading": [
+      0.524571,
+      0.643348,
+      0.883536,
+      0.659097
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11.3": {
+    "page": 60,
+    "heading": [
+      0.072857,
+      0.450419,
+      0.298312,
+      0.466168
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11.4": {
+    "page": 61,
+    "heading": [
+      0.524571,
+      0.074634,
+      0.869515,
+      0.090383
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11.5": {
+    "page": 61,
+    "heading": [
+      0.524571,
+      0.575276,
+      0.8406,
+      0.591025
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11.6": {
+    "page": 62,
+    "heading": [
+      0.072857,
+      0.190919,
+      0.462581,
+      0.206668
+    ]
+  },
+  "2021 ESC Cardiac Pacing and CRT/11.7": {
+    "page": 62,
+    "heading": [
+      0.072857,
+      0.884133,
+      0.282535,
+      0.899882
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/3": {
+    "page": 8,
+    "heading": [
+      0.516952,
+      0.815638,
+      0.86873,
+      0.834537
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/4": {
+    "page": 9,
+    "heading": [
+      0.080475,
+      0.77278,
+      0.335781,
+      0.791679
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/5": {
+    "page": 10,
+    "heading": [
+      0.072857,
+      0.072567,
+      0.379405,
+      0.091466
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/6": {
+    "page": 10,
+    "heading": [
+      0.072857,
+      0.219709,
+      0.282172,
+      0.238608
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/7": {
+    "page": 10,
+    "heading": [
+      0.516952,
+      0.189566,
+      0.780932,
+      0.208465
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/8": {
+    "page": 11,
+    "heading": [
+      0.080475,
+      0.255209,
+      0.484025,
+      0.274108
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/9": {
+    "page": 11,
+    "heading": [
+      0.080475,
+      0.820709,
+      0.375698,
+      0.839608
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/9.1": {
+    "page": 11,
+    "heading": [
+      0.080475,
+      0.873105,
+      0.474213,
+      0.888888
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/9.2": {
+    "page": 14,
+    "heading": [
+      0.072857,
+      0.173931,
+      0.445116,
+      0.19003
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/9.3": {
+    "page": 16,
+    "heading": [
+      0.072857,
+      0.357424,
+      0.321267,
+      0.373173
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/10": {
+    "page": 16,
+    "heading": [
+      0.072857,
+      0.73878,
+      0.413307,
+      0.757679
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/10.1": {
+    "page": 16,
+    "heading": [
+      0.072857,
+      0.812639,
+      0.321453,
+      0.828388
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/10.2": {
+    "page": 19,
+    "heading": [
+      0.080475,
+      0.177567,
+      0.340627,
+      0.193316
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/11": {
+    "page": 19,
+    "heading": [
+      0.080475,
+      0.386852,
+      0.302646,
+      0.40575
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/11.1": {
+    "page": 19,
+    "heading": [
+      0.080475,
+      0.439281,
+      0.30773,
+      0.45503
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/11.2": {
+    "page": 29,
+    "heading": [
+      0.080475,
+      0.240496,
+      0.387259,
+      0.256245
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/11.3": {
+    "page": 32,
+    "heading": [
+      0.516952,
+      0.441067,
+      0.846201,
+      0.456816
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/12": {
+    "page": 41,
+    "heading": [
+      0.080475,
+      0.512853,
+      0.481306,
+      0.531751
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/12.1": {
+    "page": 41,
+    "heading": [
+      0.52457,
+      0.353424,
+      0.886328,
+      0.369173
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/12.2": {
+    "page": 42,
+    "heading": [
+      0.072857,
+      0.534925,
+      0.414123,
+      0.550674
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/12.3": {
+    "page": 42,
+    "heading": [
+      0.072857,
+      0.842711,
+      0.332507,
+      0.85846
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/13": {
+    "page": 43,
+    "heading": [
+      0.080475,
+      0.567423,
+      0.481306,
+      0.586322
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/13.1": {
+    "page": 43,
+    "heading": [
+      0.52457,
+      0.57021,
+      0.756588,
+      0.585959
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/14": {
+    "page": 43,
+    "heading": [
+      0.52457,
+      0.824495,
+      0.925403,
+      0.843394
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/14.1": {
+    "page": 44,
+    "heading": [
+      0.072857,
+      0.243068,
+      0.443381,
+      0.258817
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/14.2": {
+    "page": 44,
+    "heading": [
+      0.516952,
+      0.074925,
+      0.644516,
+      0.090674
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/15": {
+    "page": 45,
+    "heading": [
+      0.080475,
+      0.477924,
+      0.354782,
+      0.496823
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/15.1": {
+    "page": 45,
+    "heading": [
+      0.080475,
+      0.530354,
+      0.223563,
+      0.546103
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/15.2": {
+    "page": 45,
+    "heading": [
+      0.080475,
+      0.661282,
+      0.237363,
+      0.677031
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/15.3": {
+    "page": 45,
+    "heading": [
+      0.52457,
+      0.074925,
+      0.663439,
+      0.090674
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/15.4": {
+    "page": 45,
+    "heading": [
+      0.52457,
+      0.366139,
+      0.652136,
+      0.381888
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/16": {
+    "page": 46,
+    "heading": [
+      0.072857,
+      0.209495,
+      0.473691,
+      0.228394
+    ]
+  },
+  "2019 ESC Supraventricular Tachycardia/17": {
+    "page": 46,
+    "heading": [
+      0.516952,
+      0.466495,
+      0.889926,
+      0.485394
+    ]
+  },
+  "2018 ESC Syncope/2.1": {
+    "page": 7,
+    "heading": [
+      0.080476,
+      0.674567,
+      0.432911,
+      0.690316
+    ]
+  },
+  "2018 ESC Syncope/3": {
+    "page": 7,
+    "heading": [
+      0.080476,
+      0.769066,
+      0.452954,
+      0.787965
+    ]
+  },
+  "2018 ESC Syncope/3.1": {
+    "page": 7,
+    "heading": [
+      0.080476,
+      0.821496,
+      0.220876,
+      0.837245
+    ]
+  },
+  "2018 ESC Syncope/3.2": {
+    "page": 8,
+    "heading": [
+      0.072857,
+      0.580639,
+      0.465348,
+      0.596388
+    ]
+  },
+  "2018 ESC Syncope/4": {
+    "page": 10,
+    "heading": [
+      0.072857,
+      0.814423,
+      0.400955,
+      0.833322
+    ]
+  },
+  "2018 ESC Syncope/4.1": {
+    "page": 10,
+    "heading": [
+      0.072857,
+      0.888281,
+      0.269752,
+      0.90403
+    ]
+  },
+  "2018 ESC Syncope/4.2": {
+    "page": 18,
+    "heading": [
+      0.072857,
+      0.712139,
+      0.262188,
+      0.727888
+    ]
+  },
+  "2018 ESC Syncope/5": {
+    "page": 29,
+    "heading": [
+      0.524571,
+      0.336209,
+      0.678111,
+      0.355108
+    ]
+  },
+  "2018 ESC Syncope/5.1": {
+    "page": 29,
+    "heading": [
+      0.524571,
+      0.367282,
+      0.892492,
+      0.383031
+    ]
+  },
+  "2018 ESC Syncope/5.2": {
+    "page": 29,
+    "heading": [
+      0.524571,
+      0.882496,
+      0.833738,
+      0.898245
+    ]
+  },
+  "2018 ESC Syncope/5.3": {
+    "page": 37,
+    "heading": [
+      0.080476,
+      0.666424,
+      0.48236,
+      0.682173
+    ]
+  },
+  "2018 ESC Syncope/5.4": {
+    "page": 39,
+    "heading": [
+      0.080476,
+      0.823781,
+      0.462697,
+      0.83953
+    ]
+  },
+  "2018 ESC Syncope/5.5": {
+    "page": 43,
+    "heading": [
+      0.080476,
+      0.074925,
+      0.459629,
+      0.090674
+    ]
+  },
+  "2018 ESC Syncope/5.6": {
+    "page": 43,
+    "heading": [
+      0.080476,
+      0.444996,
+      0.475607,
+      0.460745
+    ]
+  },
+  "2018 ESC Syncope/6": {
+    "page": 45,
+    "heading": [
+      0.524571,
+      0.714852,
+      0.709397,
+      0.733751
+    ]
+  },
+  "2018 ESC Syncope/6.1": {
+    "page": 45,
+    "heading": [
+      0.524571,
+      0.745853,
+      0.922226,
+      0.761602
+    ]
+  },
+  "2018 ESC Syncope/6.2": {
+    "page": 47,
+    "heading": [
+      0.080476,
+      0.074925,
+      0.4082,
+      0.090674
+    ]
+  },
+  "2018 ESC Syncope/7": {
+    "page": 47,
+    "heading": [
+      0.524571,
+      0.172209,
+      0.88646,
+      0.191108
+    ]
+  },
+  "2018 ESC Syncope/7.1": {
+    "page": 47,
+    "heading": [
+      0.524571,
+      0.482425,
+      0.651816,
+      0.498173
+    ]
+  },
+  "2018 ESC Syncope/8": {
+    "page": 48,
+    "heading": [
+      0.516952,
+      0.072566,
+      0.918201,
+      0.091465
+    ]
+  },
+  "2018 ESC Syncope/8.1": {
+    "page": 48,
+    "heading": [
+      0.516952,
+      0.169353,
+      0.73075,
+      0.185102
+    ]
+  },
+  "2018 ESC Syncope/8.2": {
+    "page": 50,
+    "heading": [
+      0.072857,
+      0.611424,
+      0.284757,
+      0.627173
+    ]
+  },
+  "2018 ESC Syncope/9": {
+    "page": 50,
+    "heading": [
+      0.516952,
+      0.793495,
+      0.812428,
+      0.812394
+    ]
+  },
+  "2018 ESC Syncope/9.1": {
+    "page": 50,
+    "heading": [
+      0.516952,
+      0.824496,
+      0.801066,
+      0.840245
+    ]
+  },
+  "2018 ESC Syncope/9.2": {
+    "page": 53,
+    "heading": [
+      0.524571,
+      0.58171,
+      0.885678,
+      0.597459
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/3": {
+    "page": 10,
+    "heading": [
+      0.514317,
+      0.255788,
+      0.812367,
+      0.274665
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/3.1": {
+    "page": 10,
+    "heading": [
+      0.514317,
+      0.308156,
+      0.853404,
+      0.323886
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/3.2": {
+    "page": 10,
+    "heading": [
+      0.514317,
+      0.857362,
+      0.875831,
+      0.873092
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/3.3": {
+    "page": 32,
+    "heading": [
+      0.075183,
+      0.149844,
+      0.340895,
+      0.165574
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/3.4": {
+    "page": 36,
+    "heading": [
+      0.075183,
+      0.214481,
+      0.294047,
+      0.230212
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4": {
+    "page": 40,
+    "heading": [
+      0.514317,
+      0.817765,
+      0.886717,
+      0.836641
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.1": {
+    "page": 40,
+    "heading": [
+      0.514317,
+      0.870203,
+      0.847742,
+      0.885934
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.2": {
+    "page": 42,
+    "heading": [
+      0.075183,
+      0.377074,
+      0.410896,
+      0.392804
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.4": {
+    "page": 47,
+    "heading": [
+      0.082717,
+      0.221259,
+      0.463769,
+      0.236989
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.5": {
+    "page": 47,
+    "heading": [
+      0.521851,
+      0.471105,
+      0.77325,
+      0.486836
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.6": {
+    "page": 49,
+    "heading": [
+      0.521851,
+      0.255433,
+      0.619948,
+      0.271163
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.7": {
+    "page": 55,
+    "heading": [
+      0.521851,
+      0.872558,
+      0.708375,
+      0.888288
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.8": {
+    "page": 62,
+    "heading": [
+      0.514317,
+      0.572557,
+      0.724375,
+      0.588287
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.9": {
+    "page": 64,
+    "heading": [
+      0.514317,
+      0.661094,
+      0.788112,
+      0.676825
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.10": {
+    "page": 65,
+    "heading": [
+      0.521851,
+      0.365802,
+      0.836327,
+      0.381532
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/4.11": {
+    "page": 66,
+    "heading": [
+      0.075183,
+      0.075432,
+      0.379746,
+      0.091162
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/5": {
+    "page": 66,
+    "heading": [
+      0.514317,
+      0.542234,
+      0.846402,
+      0.561111
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/5.1": {
+    "page": 67,
+    "heading": [
+      0.082717,
+      0.075432,
+      0.458247,
+      0.091162
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/5.2": {
+    "page": 67,
+    "heading": [
+      0.082717,
+      0.809561,
+      0.460394,
+      0.825291
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/5.3": {
+    "page": 67,
+    "heading": [
+      0.521851,
+      0.628348,
+      0.864179,
+      0.644078
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/5.4": {
+    "page": 68,
+    "heading": [
+      0.075183,
+      0.713318,
+      0.460385,
+      0.729048
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/6": {
+    "page": 68,
+    "heading": [
+      0.075183,
+      0.808989,
+      0.438895,
+      0.827866
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/6.2": {
+    "page": 69,
+    "heading": [
+      0.082717,
+      0.494934,
+      0.248455,
+      0.510665
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/6.3": {
+    "page": 70,
+    "heading": [
+      0.514317,
+      0.319856,
+      0.798621,
+      0.335587
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/6.4": {
+    "page": 71,
+    "heading": [
+      0.521851,
+      0.075432,
+      0.866129,
+      0.091162
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/6.5": {
+    "page": 72,
+    "heading": [
+      0.075183,
+      0.359024,
+      0.336777,
+      0.374754
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/6.6": {
+    "page": 72,
+    "heading": [
+      0.514317,
+      0.434577,
+      0.717201,
+      0.450308
+    ]
+  },
+  "2021 ESC Cardiovascular Prevention/6.7": {
+    "page": 73,
+    "heading": [
+      0.082717,
+      0.661094,
+      0.270359,
+      0.676825
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/2.1": {
+    "page": 8,
+    "heading": [
+      0.519905,
+      0.780448,
+      0.691076,
+      0.796197
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/3": {
+    "page": 11,
+    "heading": [
+      0.061905,
+      0.211151,
+      0.415574,
+      0.23005
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/3.1": {
+    "page": 11,
+    "heading": [
+      0.061905,
+      0.282733,
+      0.242399,
+      0.298482
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/3.2": {
+    "page": 11,
+    "heading": [
+      0.061905,
+      0.72252,
+      0.348985,
+      0.738269
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/3.3": {
+    "page": 12,
+    "heading": [
+      0.071428,
+      0.673805,
+      0.300784,
+      0.689554
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/3.4": {
+    "page": 15,
+    "heading": [
+      0.061905,
+      0.72959,
+      0.395558,
+      0.745339
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/4": {
+    "page": 15,
+    "heading": [
+      0.51038,
+      0.686151,
+      0.823052,
+      0.70505
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/4.1": {
+    "page": 19,
+    "heading": [
+      0.061905,
+      0.701447,
+      0.393095,
+      0.717196
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/4.2": {
+    "page": 19,
+    "heading": [
+      0.061905,
+      0.896662,
+      0.396551,
+      0.912411
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/4.3": {
+    "page": 20,
+    "heading": [
+      0.519905,
+      0.132233,
+      0.930172,
+      0.147982
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/4.4": {
+    "page": 22,
+    "heading": [
+      0.519905,
+      0.717233,
+      0.850562,
+      0.732982
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/4.5": {
+    "page": 25,
+    "heading": [
+      0.061905,
+      0.736948,
+      0.468276,
+      0.752697
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5": {
+    "page": 28,
+    "heading": [
+      0.071428,
+      0.577222,
+      0.397203,
+      0.596121
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.1": {
+    "page": 29,
+    "heading": [
+      0.061905,
+      0.780234,
+      0.293636,
+      0.795983
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.2": {
+    "page": 29,
+    "heading": [
+      0.51038,
+      0.464019,
+      0.673656,
+      0.479768
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.3": {
+    "page": 30,
+    "heading": [
+      0.071428,
+      0.364019,
+      0.205096,
+      0.379768
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.4": {
+    "page": 31,
+    "heading": [
+      0.061905,
+      0.53552,
+      0.329444,
+      0.551269
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.5": {
+    "page": 31,
+    "heading": [
+      0.061905,
+      0.758448,
+      0.286979,
+      0.774196
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.6": {
+    "page": 32,
+    "heading": [
+      0.071428,
+      0.219377,
+      0.470553,
+      0.235126
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.7": {
+    "page": 32,
+    "heading": [
+      0.519905,
+      0.498019,
+      0.801018,
+      0.513768
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.8": {
+    "page": 33,
+    "heading": [
+      0.061905,
+      0.075305,
+      0.282748,
+      0.091054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.9": {
+    "page": 33,
+    "heading": [
+      0.061905,
+      0.589162,
+      0.486246,
+      0.604911
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.10": {
+    "page": 35,
+    "heading": [
+      0.061905,
+      0.794947,
+      0.275974,
+      0.810696
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.11": {
+    "page": 35,
+    "heading": [
+      0.51038,
+      0.718662,
+      0.916415,
+      0.734411
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/5.12": {
+    "page": 36,
+    "heading": [
+      0.071428,
+      0.159163,
+      0.410149,
+      0.174912
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/6": {
+    "page": 36,
+    "heading": [
+      0.071428,
+      0.786509,
+      0.206877,
+      0.805408
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/6.1": {
+    "page": 36,
+    "heading": [
+      0.519905,
+      0.204234,
+      0.899717,
+      0.219983
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/6.2": {
+    "page": 36,
+    "heading": [
+      0.519905,
+      0.573663,
+      0.812647,
+      0.589411
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/6.3": {
+    "page": 42,
+    "heading": [
+      0.071428,
+      0.845591,
+      0.467985,
+      0.86134
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/6.4": {
+    "page": 43,
+    "heading": [
+      0.51038,
+      0.538448,
+      0.718265,
+      0.554197
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/6.5": {
+    "page": 44,
+    "heading": [
+      0.519905,
+      0.819162,
+      0.890512,
+      0.834911
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/7": {
+    "page": 45,
+    "heading": [
+      0.51038,
+      0.664152,
+      0.662006,
+      0.683051
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/7.1": {
+    "page": 45,
+    "heading": [
+      0.51038,
+      0.820162,
+      0.881144,
+      0.835911
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/7.2": {
+    "page": 47,
+    "heading": [
+      0.061905,
+      0.448376,
+      0.432669,
+      0.464125
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/8": {
+    "page": 48,
+    "heading": [
+      0.519905,
+      0.641865,
+      0.903732,
+      0.660764
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/8.1": {
+    "page": 49,
+    "heading": [
+      0.061905,
+      0.294091,
+      0.399189,
+      0.30984
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/8.2": {
+    "page": 49,
+    "heading": [
+      0.51038,
+      0.834591,
+      0.847664,
+      0.85034
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9": {
+    "page": 50,
+    "heading": [
+      0.071428,
+      0.296222,
+      0.446776,
+      0.315121
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9.1": {
+    "page": 50,
+    "heading": [
+      0.071428,
+      0.324948,
+      0.368362,
+      0.340697
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9.2": {
+    "page": 50,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.807505,
+      0.091054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9.3": {
+    "page": 50,
+    "heading": [
+      0.519905,
+      0.867376,
+      0.786458,
+      0.883125
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9.4": {
+    "page": 52,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.373154,
+      0.091054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9.5": {
+    "page": 53,
+    "heading": [
+      0.061905,
+      0.30459,
+      0.408837,
+      0.320339
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9.6": {
+    "page": 54,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.942361,
+      0.091054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/9.7": {
+    "page": 55,
+    "heading": [
+      0.061905,
+      0.838377,
+      0.44741,
+      0.854126
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/10": {
+    "page": 55,
+    "heading": [
+      0.51038,
+      0.815937,
+      0.924241,
+      0.834836
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/10.1": {
+    "page": 56,
+    "heading": [
+      0.071428,
+      0.139163,
+      0.258997,
+      0.154912
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/10.2": {
+    "page": 56,
+    "heading": [
+      0.071428,
+      0.251304,
+      0.22435,
+      0.267053
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/10.3": {
+    "page": 56,
+    "heading": [
+      0.071428,
+      0.435876,
+      0.21362,
+      0.451625
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11": {
+    "page": 56,
+    "heading": [
+      0.519905,
+      0.07508,
+      0.904753,
+      0.093979
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.1": {
+    "page": 56,
+    "heading": [
+      0.519905,
+      0.103876,
+      0.8218,
+      0.119625
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.2": {
+    "page": 58,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.495779,
+      0.091054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.3": {
+    "page": 58,
+    "heading": [
+      0.519905,
+      0.664447,
+      0.871693,
+      0.680196
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.4": {
+    "page": 59,
+    "heading": [
+      0.51038,
+      0.466519,
+      0.910742,
+      0.482268
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.5": {
+    "page": 59,
+    "heading": [
+      0.51038,
+      0.809448,
+      0.774942,
+      0.825197
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.6": {
+    "page": 60,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.935039,
+      0.091054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.7": {
+    "page": 60,
+    "heading": [
+      0.519905,
+      0.400876,
+      0.943713,
+      0.416625
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.8": {
+    "page": 62,
+    "heading": [
+      0.071428,
+      0.780448,
+      0.324351,
+      0.796197
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.9": {
+    "page": 63,
+    "heading": [
+      0.061905,
+      0.55209,
+      0.394416,
+      0.567839
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/11.10": {
+    "page": 64,
+    "heading": [
+      0.519905,
+      0.075305,
+      0.914467,
+      0.091054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/12": {
+    "page": 64,
+    "heading": [
+      0.519905,
+      0.795795,
+      0.94543,
+      0.814693
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/12.1": {
+    "page": 64,
+    "heading": [
+      0.519905,
+      0.867376,
+      0.737239,
+      0.883125
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/12.2": {
+    "page": 65,
+    "heading": [
+      0.061905,
+      0.163233,
+      0.307669,
+      0.178982
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/12.3": {
+    "page": 65,
+    "heading": [
+      0.51038,
+      0.15402,
+      0.818987,
+      0.169769
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/12.4": {
+    "page": 66,
+    "heading": [
+      0.071428,
+      0.402305,
+      0.243137,
+      0.418054
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/12.5": {
+    "page": 66,
+    "heading": [
+      0.071428,
+      0.704233,
+      0.452761,
+      0.719982
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/12.6": {
+    "page": 66,
+    "heading": [
+      0.519905,
+      0.480662,
+      0.88319,
+      0.49641
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/13": {
+    "page": 67,
+    "heading": [
+      0.061905,
+      0.52908,
+      0.339699,
+      0.547978
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/14": {
+    "page": 67,
+    "heading": [
+      0.061905,
+      0.803366,
+      0.448478,
+      0.822264
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/14.1": {
+    "page": 67,
+    "heading": [
+      0.061905,
+      0.896376,
+      0.33243,
+      0.912125
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/14.2": {
+    "page": 67,
+    "heading": [
+      0.51038,
+      0.679519,
+      0.859474,
+      0.695267
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/14.3": {
+    "page": 67,
+    "heading": [
+      0.51038,
+      0.838377,
+      0.793299,
+      0.854126
+    ]
+  },
+  "2025 ESC Myocarditis and Pericarditis/14.4": {
+    "page": 68,
+    "heading": [
+      0.071428,
+      0.075305,
+      0.435845,
+      0.091054
+    ]
+  }
+}

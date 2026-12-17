@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EAA110000000000000000001 /* EmailTasks.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA110000000000000000002 /* EmailTasks.swift */; };
+		EAA110000000000000000003 /* PersonalConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA110000000000000000004 /* PersonalConfig.swift */; };
+		12D1B56196761DF55D8C388C /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 673B0CA482DD90339915EB6B /* Cocoa.framework */; };
+		783E28BE5B84BF695A066077 /* OnTrackMacWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81C6C2E5FEFFDE3651A4B8C7 /* OnTrackMacWidget.swift */; };
+		834BB3B1CFC1CA019D09FB49 /* OnTrackMacWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 74AA4E14CFE234D9C177D342 /* OnTrackMacWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8E67B5167358CD669FDC925E /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 673B0CA482DD90339915EB6B /* Cocoa.framework */; };
+		9D3F8814DDC14B3162279FDF /* MacChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B10513488F60F8607951E45 /* MacChecklist.swift */; };
+		AC83517B0EC7E60B14A7D820 /* OnTrackMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA300958DC202AF5616D05C /* OnTrackMacApp.swift */; };
+		FEE6713808BBFF9D898DD6E9 /* MacChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B10513488F60F8607951E45 /* MacChecklist.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		28879DF243B61F6C807F2BFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D406D151F641D0C2DBB10AED /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A03D6B761698547DC2E55820;
+			remoteInfo = OnTrackMacWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2A6E228090DAFC0828C60093 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				834BB3B1CFC1CA019D09FB49 /* OnTrackMacWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		EAA110000000000000000002 /* EmailTasks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EmailTasks.swift; path = ../Shared/EmailTasks.swift; sourceTree = "<group>"; };
+		EAA110000000000000000004 /* PersonalConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PersonalConfig.swift; path = ../Shared/PersonalConfig.swift; sourceTree = "<group>"; };
+		1B10513488F60F8607951E45 /* MacChecklist.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MacChecklist.swift; path = Shared/MacChecklist.swift; sourceTree = "<group>"; };
+		1FA300958DC202AF5616D05C /* OnTrackMacApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnTrackMacApp.swift; path = App/OnTrackMacApp.swift; sourceTree = "<group>"; };
+		673B0CA482DD90339915EB6B /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		6B089BE4C52D9C51E769C953 /* On Track for Mac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "On Track for Mac.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		74AA4E14CFE234D9C177D342 /* OnTrackMacWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OnTrackMacWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		81C6C2E5FEFFDE3651A4B8C7 /* OnTrackMacWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnTrackMacWidget.swift; path = Widget/OnTrackMacWidget.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		120B07FC08A381B94CF10544 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12D1B56196761DF55D8C388C /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F28D47E9897FB899D77F1D45 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E67B5167358CD669FDC925E /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F7B04284B8FE42C566E8B71 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6B089BE4C52D9C51E769C953 /* On Track for Mac.app */,
+				74AA4E14CFE234D9C177D342 /* OnTrackMacWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2CCB9E105BF6CA91044B6210 = {
+			isa = PBXGroup;
+			children = (
+				0F7B04284B8FE42C566E8B71 /* Products */,
+				A2697B9857C81D5F90DC3BDC /* Frameworks */,
+				1FA300958DC202AF5616D05C /* OnTrackMacApp.swift */,
+				EAA110000000000000000002 /* EmailTasks.swift */,
+				EAA110000000000000000004 /* PersonalConfig.swift */,
+				1B10513488F60F8607951E45 /* MacChecklist.swift */,
+				81C6C2E5FEFFDE3651A4B8C7 /* OnTrackMacWidget.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		3CA053989299B4F891ECA71D /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				673B0CA482DD90339915EB6B /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		A2697B9857C81D5F90DC3BDC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3CA053989299B4F891ECA71D /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		66DEDC9B32CF097DD705D196 /* On Track for Mac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6225771D73362FC447D1C657 /* Build configuration list for PBXNativeTarget "On Track for Mac" */;
+			buildPhases = (
+				1DF5E449DF6C98D5211E0C25 /* Sources */,
+				120B07FC08A381B94CF10544 /* Frameworks */,
+				03D674E7ECD20F00BF0E11B8 /* Resources */,
+				2A6E228090DAFC0828C60093 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08A81DE8EB985563A67032C1 /* PBXTargetDependency */,
+			);
+			name = "On Track for Mac";
+			productName = "On Track for Mac";
+			productReference = 6B089BE4C52D9C51E769C953 /* On Track for Mac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A03D6B761698547DC2E55820 /* OnTrackMacWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2C1855F037DF53BF3CCC3DB /* Build configuration list for PBXNativeTarget "OnTrackMacWidget" */;
+			buildPhases = (
+				34F3C062B0EFEDBD835B3CAA /* Sources */,
+				F28D47E9897FB899D77F1D45 /* Frameworks */,
+				337D67CC7C4431D0DB25EE3C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OnTrackMacWidget;
+			productName = OnTrackMacWidget;
+			productReference = 74AA4E14CFE234D9C177D342 /* OnTrackMacWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D406D151F641D0C2DBB10AED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 6440A03E542512AE38BFC007 /* Build configuration list for PBXProject "OnTrackMac" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2CCB9E105BF6CA91044B6210;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0F7B04284B8FE42C566E8B71 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				66DEDC9B32CF097DD705D196 /* On Track for Mac */,
+				A03D6B761698547DC2E55820 /* OnTrackMacWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		03D674E7ECD20F00BF0E11B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		337D67CC7C4431D0DB25EE3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1DF5E449DF6C98D5211E0C25 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC83517B0EC7E60B14A7D820 /* OnTrackMacApp.swift in Sources */,
+				EAA110000000000000000001 /* EmailTasks.swift in Sources */,
+				EAA110000000000000000003 /* PersonalConfig.swift in Sources */,
+				9D3F8814DDC14B3162279FDF /* MacChecklist.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34F3C062B0EFEDBD835B3CAA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEE6713808BBFF9D898DD6E9 /* MacChecklist.swift in Sources */,
+				783E28BE5B84BF695A066077 /* OnTrackMacWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		08A81DE8EB985563A67032C1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = OnTrackMacWidget;
+			target = A03D6B761698547DC2E55820 /* OnTrackMacWidget */;
+			targetProxy = 28879DF243B61F6C807F2BFA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		43307A11C16736880291613F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Mac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 33U62D4LL2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "On Track";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesplumb.ontrack.mac.widget;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4D4482982D0277B17A775B93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Mac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 33U62D4LL2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "On Track";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesplumb.ontrack.mac.widget;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		56AC59F27DE7D664D3A59E50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B1737A3E11689667F001759C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D04DF054F305D63B3662FA18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Mac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 33U62D4LL2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "On Track";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesplumb.ontrack.mac;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EB0B63BCDF820DE3B86DC315 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Mac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 33U62D4LL2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "On Track";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesplumb.ontrack.mac;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6225771D73362FC447D1C657 /* Build configuration list for PBXNativeTarget "On Track for Mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB0B63BCDF820DE3B86DC315 /* Release */,
+				D04DF054F305D63B3662FA18 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6440A03E542512AE38BFC007 /* Build configuration list for PBXProject "OnTrackMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56AC59F27DE7D664D3A59E50 /* Debug */,
+				B1737A3E11689667F001759C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E2C1855F037DF53BF3CCC3DB /* Build configuration list for PBXNativeTarget "OnTrackMacWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				43307A11C16736880291613F /* Release */,
+				4D4482982D0277B17A775B93 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D406D151F641D0C2DBB10AED /* Project object */;
+}

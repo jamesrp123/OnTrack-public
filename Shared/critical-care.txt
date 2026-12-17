@@ -1,0 +1,15 @@
+Critical Care::01 Guidelines::SCCM-ESICM::2026 — Surviving Sepsis Campaign: Adult Sepsis and Septic Shock
+Critical Care::01 Guidelines::ATS::2024 — An Update on Management of Adult Patients with ARDS
+Critical Care::01 Guidelines::SCCM::2025 — Focused Update to PADIS Guidelines
+Cardio Anki::04 ASE Echocardiography::06 Acquisition, POCUS & Laboratory Practice::2020 — POCUS and Critical Care Echocardiography
+Critical Care::02 Trials::01 Sepsis & Shock::2018 — ADRENAL
+Critical Care::02 Trials::01 Sepsis & Shock::2018 — APROCCHSS
+Critical Care::02 Trials::01 Sepsis & Shock::2018 — SMART
+Critical Care::02 Trials::01 Sepsis & Shock::2022 — CLASSIC
+Critical Care::02 Trials::01 Sepsis & Shock::2022 — PLUS
+Critical Care::02 Trials::01 Sepsis & Shock::2023 — CLOVERS
+Critical Care::02 Trials::02 Respiratory Failure & Ventilation::2000 — ARMA
+Critical Care::02 Trials::02 Respiratory Failure & Ventilation::2013 — PROSEVA
+Critical Care::02 Trials::03 AKI & Renal Support::2020 — STARRT-AKI
+Critical Care::02 Trials::04 Infection & Pneumonia::2023 — CAPE-COD
+Critical Care::02 Trials::05 ICU Supportive Care::2024 — REVISE

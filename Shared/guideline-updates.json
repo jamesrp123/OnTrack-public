@@ -1,0 +1,119 @@
+[
+  {
+    "previous": "2022 Heart Failure",
+    "current": "2026 ESC Heart Failure",
+    "source": "https://doi.org/10.1093/eurheartj/ehag100",
+    "verified": "2026-12-02",
+    "filename": "2026/esc-2026-heart-failure.pdf",
+    "sha256": "efd193d7209fcc14613c77933cc9e2b41bf6afd2524481d3095918989f9701a3",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2020 Valvular Heart Disease",
+    "current": "2025 ESC-EACTS Valvular Heart Disease",
+    "source": "https://doi.org/10.1093/eurheartj/ehaf194",
+    "verified": "2026-12-02",
+    "filename": "2025/esc-2025-valvular-heart-disease.pdf",
+    "sha256": "ac802e9e3661515038fe2181fd8857d23dd7d551188dc4f0a18b80666724c812",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2023 Atrial Fibrillation",
+    "current": "2024 ESC Atrial Fibrillation",
+    "source": "https://doi.org/10.1093/eurheartj/ehae176",
+    "verified": "2026-12-02",
+    "filename": "2024/esc-2024-atrial-fibrillation.pdf",
+    "sha256": "88752c7e6ae0aeece5f9febe06af8dd6a93384d26e7f11cc411e0088a3a36615",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2023 Chronic Coronary Disease",
+    "current": "2024 ESC Chronic Coronary Syndromes",
+    "source": "https://doi.org/10.1093/eurheartj/ehae177",
+    "verified": "2026-12-02",
+    "filename": "2024/esc-2024-chronic-coronary-syndromes.pdf",
+    "sha256": "82d18f30059768b011e60a0932cd5454b17bc437dd76e9519c179cb9e513ca3d",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2022 Aortic Disease",
+    "current": "2024 ESC Peripheral Arterial and Aortic Diseases",
+    "source": "https://doi.org/10.1093/eurheartj/ehae179",
+    "verified": "2026-12-02",
+    "filename": "2024/esc-2024-peripheral-arterial-aortic-diseases.pdf",
+    "sha256": "4ba115bfae21427d91eb6e78f9721748ed661e848b84c824b55cc27d6df6bef1",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2017 Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+    "current": "2022 ESC Ventricular Arrhythmias and Sudden Cardiac Death",
+    "source": "https://doi.org/10.1093/eurheartj/ehac262",
+    "verified": "2026-12-02",
+    "filename": "2022/esc-2022-ventricular-arrhythmias-scd.pdf",
+    "sha256": "2fbf872a781aa74b17cd09a6661c89f621964d8a5f2484926f991210b7810c1e",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2018 Bradycardia and Cardiac Conduction Delay",
+    "current": "2021 ESC Cardiac Pacing and CRT",
+    "source": "https://doi.org/10.1093/eurheartj/ehab364",
+    "verified": "2026-12-02",
+    "filename": "2021/esc-2021-pacing-crt.pdf",
+    "sha256": "9c4e35cfbc2b95ee97413cdd5ff257e1796a1b84b68ba1a2c661ae1203776561",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2015 Supraventricular Tachycardia",
+    "current": "2019 ESC Supraventricular Tachycardia",
+    "source": "https://doi.org/10.1093/eurheartj/ehz467",
+    "verified": "2026-12-02",
+    "filename": "2019/esc-2019-svt.pdf",
+    "sha256": "74d76f92187e8bfdfdffecb26d6b90fd6718143d1e0de16fdc0eb40549076092",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2017 Syncope",
+    "current": "2018 ESC Syncope",
+    "source": "https://doi.org/10.1093/eurheartj/ehy037",
+    "verified": "2026-12-02",
+    "filename": "2018/esc-2018-syncope.pdf",
+    "sha256": "48f8869802b9b4b3339955e44f7616fa3f90fd2abd872100c350231a683920c7",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2019 Primary Prevention",
+    "current": "2021 ESC Cardiovascular Prevention",
+    "source": "https://doi.org/10.1093/eurheartj/ehab484",
+    "verified": "2026-12-02",
+    "filename": "2021/esc-2021-prevention.pdf",
+    "sha256": "d59a941762da4d2c224a8682655f47f87d132545910d18688032b5a48ea9a879",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2024 Diagnosis and Management of Myocarditis",
+    "current": "2025 ESC Myocarditis and Pericarditis",
+    "source": "https://doi.org/10.1093/eurheartj/ehaf192",
+    "verified": "2026-12-02",
+    "filename": "2025/esc-2025-myocarditis-pericarditis.pdf",
+    "sha256": "ccbc1ad96290963e02d56344427d7b81f0c8fcbd100f143b5fbce8378d8cac2b",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2024 Patients Hospitalized With Heart Failure (Focused Update)",
+    "current": "2026 ESC Heart Failure",
+    "source": "https://doi.org/10.1093/eurheartj/ehag100",
+    "verified": "2026-12-02",
+    "filename": "2026/esc-2026-heart-failure.pdf",
+    "sha256": "efd193d7209fcc14613c77933cc9e2b41bf6afd2524481d3095918989f9701a3",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  },
+  {
+    "previous": "2024 Treatment of Heart Failure With Reduced Ejection Fraction",
+    "current": "2026 ESC Heart Failure",
+    "source": "https://doi.org/10.1093/eurheartj/ehag100",
+    "verified": "2026-12-02",
+    "filename": "2026/esc-2026-heart-failure.pdf",
+    "sha256": "efd193d7209fcc14613c77933cc9e2b41bf6afd2524481d3095918989f9701a3",
+    "relationship": "Newer ESC guidance; ACC/AHA guidance retained for comparison"
+  }
+]
